@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">calculadora_2026</string>
+    <string name="select_color">Color seleccionado:</string>
+    <string name="save_favorite">Guardar en Favoritos:</string>
+    <string name="apply_theme">Aplicar tema:</string>
+    <string name="favorites">Favoritos:</string>
+</resources>
